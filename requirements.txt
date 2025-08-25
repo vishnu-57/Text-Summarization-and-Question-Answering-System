@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+PyPDF2
+langchain
+sentence-transformers
+google-generativeai
+langchain-community
+langchain-google-genai
+python-dotenv
